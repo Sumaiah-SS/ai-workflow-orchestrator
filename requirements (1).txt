@@ -1,0 +1,17 @@
+# AI Workflow Orchestration Platform Requirements
+
+# AI APIs
+anthropic>=0.18.0
+google-generativeai>=0.3.0
+
+# Web framework for webhooks
+fastapi>=0.109.0
+uvicorn>=0.27.0
+
+# Data processing
+pydantic>=2.5.0
+python-dotenv>=1.0.0
+
+# Optional: Database support
+# sqlalchemy>=2.0.0
+# redis>=5.0.0
